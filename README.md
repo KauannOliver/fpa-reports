@@ -40,7 +40,7 @@ The application uses a custom cookie-based session flow and service-role databas
 
 ## Snapshot review
 
-This is the Next.js/Supabase implementation, distinct from [Enterprise Indicators Portal](https://github.com/KauannOliver/enterprise-indicators-portal), which uses React/Vite and Netlify Functions. The support directory uses a fictitious contact. No internal reports are distributed.
+The support directory uses a fictitious contact. No internal reports are distributed.
 
 Git-triggered Vercel deployment is disabled in the included web configurations. This update publishes source and documentation only.
 
