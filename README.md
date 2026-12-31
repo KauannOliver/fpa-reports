@@ -1,14 +1,10 @@
-<div align="center">
-
-> Source prototype: administration field/type contracts require repair, and the current build needs additional Supabase configuration. See [verification](docs/VERIFICATION.md) before attempting local use.
-
 # Business Reporting Portal
 
 A role-based portal for publishing, organizing, and controlling access to embedded business reports.
 
 **Next.js · TypeScript · Supabase**
 
-</div>
+> Source prototype: administration field/type contracts require repair, and the current build needs additional Supabase configuration. See [verification](docs/VERIFICATION.md) before attempting local use.
 
 ## Overview
 
@@ -36,7 +32,6 @@ Requires Node.js and pnpm. Run `pnpm install`, configure the environment variabl
 ## Security note
 
 The application uses a custom cookie-based session flow and service-role database access. Review session protections, authorization rules, Supabase policies, and production configuration before deploying with real users or reports. This repository contains application code, not report data.
-
 
 ## Snapshot review
 
